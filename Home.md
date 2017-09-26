@@ -8,7 +8,7 @@
 
 ### Fluxo principal
 1.	Usuário seleciona AnexarImagem
-2.	Sistema apresenta os tipos de documento. 
+2.	Sistema apresenta os tipos de documentos. 
 3.	Usuário seleciona o tipo de documento desejado
 4.	Usuário clica em Procurar.
 5.	Sistema exibe a tela de escolher arquivo a carregar
@@ -42,6 +42,7 @@ b)	Retorna ao passo (5).
 ### Fluxo Alternativo(5) Documento não encontrado.
 a)	O sistema exibe a mensagem “Documento não encontrado" 
 b)	Retorna ao passo (4).
+
  
 ## CSU03 Listar Documento
 ## Ator: Usuário.
@@ -65,6 +66,12 @@ b)	Retorna ao passo (4).
 
 
 
+Diagrama de Classes
 ![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/classe.png)
+
+Diagrama de Entidade Relacionamento (DER)
+
 ![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/der.png)
+
+Diagrama de pacotes
 ![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/pacotes.png)
