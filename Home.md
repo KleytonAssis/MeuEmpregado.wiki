@@ -1,3 +1,5 @@
+## Diagrama de casos de uso
+
 ![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/caso%20de%20uso.png)
 
 
@@ -75,3 +77,12 @@ b)	Retorna ao passo (4).
 
 ## Diagrama de pacotes
 ![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/pacotes.png)
+
+## Protótipo de Tela 
+### Cadastro de documento
+
+![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/Cadastro_documento.png)
+
+### Pesquisa de documento
+
+![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/Tela_Busca.JPG)
