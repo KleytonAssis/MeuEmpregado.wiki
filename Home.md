@@ -1,4 +1,70 @@
-![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/classe.png)
 ![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/caso%20de%20uso.png)
+
+
+
+## CSU01 Anexar Imagem
+## Ator: Usuário.
+### Descrição: Indica as etapas de como cadastrar um modelo no sistema.
+
+### Fluxo principal
+1.	Usuário seleciona AnexarImagem
+2.	Sistema apresenta os tipos de documento. 
+3.	Usuário seleciona o tipo de documento desejado
+4.	Usuário clica em Procurar.
+5.	Sistema exibe a tela de escolher arquivo a carregar
+6.	Usuário seleciona a imagem desejada
+7.	Sistema executa o CSU04. 
+8.	Usuário clica em salvar. 
+9.	Sistema exibe a mensagem "Documento Salvo".
+10.	Sistema exibe os documentos já cadastrados.
+11.	Caso de uso se encerra;
+
+
+### Fluxo Alternativo(6) Imagem não suportada.
+a)	O sistema exibe a mensagem "Imagem não suportada" 
+b)	Retorna ao passo (5).
+
+ 
+## CSU02 Pesquisar Documento
+## Ator: Usuário.
+### Descrição: Indica as etapas de como cadastrar um modelo no sistema.
+
+### Fluxo principal
+1.	Usuário seleciona Pesquisar documentos.
+2.	Sistema exibe a tela.
+3.	Sistema carrega os tipos de documentos.
+4.	Usuário seleciona o documento desejado.
+5.	Usuário clica em pesquisar.
+6.	Sistema executa o CS03.
+7.	Caso de uso se encerra.
+
+
+### Fluxo Alternativo(5) Documento não encontrado.
+a)	O sistema exibe a mensagem “Documento não encontrado" 
+b)	Retorna ao passo (4).
+ 
+## CSU03 Listar Documento
+## Ator: Usuário.
+### Descrição: Indica as etapas de como cadastrar um modelo no sistema.
+
+### Fluxo principal
+1.	Sistema carrega os tipos de documentos.
+2.	Sistema lista os documentos pesquisados.
+3.	Caso de uso se encerra.
+
+
+## CSU04 Exibir Documento
+## Ator: Usuário.
+### Descrição: Indica as etapas de como cadastrar um modelo no sistema.
+
+### Fluxo principal
+1.	Sistema carrega os documento.
+2.	Sistema exibe documento.
+3.	Caso de uso se encerra.
+
+
+
+
+![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/classe.png)
 ![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/der.png)
 ![](https://github.com/KleytonAssis/MeuEmpregado/blob/master/MeuEmpregado/src/Imagens/pacotes.png)
