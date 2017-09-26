@@ -67,6 +67,26 @@ b)	Retorna ao passo (4).
 3.	Caso de uso se encerra.
 
 
+## Descrição de casos de uso (Fase especificação)
+
+## CSU01 Anexar Imagem
+
+1.	Usuário seleciona AnexarImagem
+2.	Sistema apresenta os tipos de documento. 
+  Acionando o método Tipodocumento.Listar();
+3.	Usuário seleciona o tipo de documento desejado
+4.	Usuário clica em Procurar.
+  Acionando o método Servlet.doPost() & Facade.CarregarImagem();
+5.	Sistema exibe a tela de escolher arquivo a carregar
+6.	Usuário seleciona a imagem desejada
+7.	Sistema exibe a imagem. 
+  Acionando o método Servlet.doPost.carregarImagem();
+8.	Usuário clica em salvar. 
+  Acionando o método Servlet.SalvarImagem();
+9.	Sistema exibe a mensagem "Documento Salvo".
+10.	Sistema exibe os documentos já cadastrados.
+  Acionando o método Servlet.DocCadastrados();
+11.	Caso de uso se encerra;
 
 
 ## Diagrama de Classes
